@@ -1,0 +1,33 @@
+body
+{
+    margin: 20px;  /*  margin to all the sides of the body */
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+.avatar
+{
+    width: 150px;  /* image size */
+    
+}
+.card
+{
+    
+    padding:20px;
+    display: flex; /* automatically gives it a block */
+    justify-content: space-around; /*give space between the elements */
+    width: 400px;  /* these three steps for centering the card */
+    margin-left: auto;
+    margin-right:auto;
+    text-align: center; /* to centre full stack and mumbai */
+    background: #ddebf8;  /* background blue color */
+    color: #2b2839;  /* text color */
+    border-bottom: 6px solid #d8cefe; /*bottom purple color */
+}
+.italic
+{
+    font-style: italic;
+}
+.border-blue
+{
+    border: 1px dotted blue;
+
+}
